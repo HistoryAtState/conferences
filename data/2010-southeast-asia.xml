@@ -313,20 +313,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 29, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="620933159001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=9NTgVKhFne4">
+                            <desc>Opening Address by Secretary of State Hillary Rodham Clinton</desc>
+                        </media>
+                    </figure>
 
                     <p>Thank you very much, Ambassador, and it’s a great pleasure and privilege for
                         me to welcome all of you to the Department of State. I know we have in this
@@ -450,20 +441,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 29, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="620935370001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=0Q1SWwOvQ8k">
+                            <desc>Address by Dr. Henry A. Kissinger</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <hi rend="strong">SECRETARY KISSINGER:</hi> Thank you very much. I must
@@ -1022,20 +1004,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 29, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="620970034001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=_mmykxPuBpc">
+                            <desc>Keynote Address by Ambassador Richard C. Holbrooke</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <hi rend="strong">MODERATOR:</hi> I would like now to turn to Ambassador
@@ -1780,20 +1753,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 29, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="635457473001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=Wv-cvPCba8s">
+                            <desc>The View from Hanoi: Historians from the Socialist Republic of Vietnam</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <list type="participants">
@@ -2795,20 +2759,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 29, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="726241127001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=4Mu9gPY9QWg">
+                            <desc>Senior Scholars’ Interpretations of the American Experience in Southeast Asia</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <list type="participants">
@@ -3888,20 +3843,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 29, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="635436536001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=VtZ6mLqebqM">
+                            <desc>Media Roundtable Discussion</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <list type="participants">
@@ -5062,20 +5008,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 30, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="635457501001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=Vkqqw4oRMPw">
+                            <desc>Address by Ambassador John D. Negroponte</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <hi rend="strong">AMBASSADOR. BRYNN:</hi> Again, I’m Edward Brynn,<hi
@@ -5768,20 +5705,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 30, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="739508859001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=Um0SpS8IoMM">
+                            <desc>With Friends Like These: The United States and its Allies</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <list type="participants">
@@ -7036,20 +6964,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 30, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="635436537001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=qKBC8EjbtFA">
+                            <desc>Fighting While Negotiating: Force and Diplomacy in the Vietnam War</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <list>
@@ -8355,20 +8274,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 30, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="635436543001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=mN2fnQKvBfs">
+                            <desc>The Battle for Hearts and Minds: Counterinsurgency and Reconstruction Programs in Vietnam</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <list>
@@ -9713,20 +9623,11 @@
                     <p>East Auditorium, George C. Marshall Conference Center<lb/> Washington, D.C.
                         <lb/> September 30, 2010</p>
 
-                    <!-- Start of Brightcove Player -->
-                    <div style="position: relative; display: block;"
-                        xmlns="http://www.w3.org/1999/xhtml">
-                        <div style="padding-top: 56.25%;">
-                            <video class="video-js" controls="controls" data-account="1705665025"
-                                data-application-id="data-application-id" data-embed="default"
-                                data-player="HJ8lQG1Eg" data-video-id="635450480001"
-                                style="position: absolute; top: 0px; right: 0px; bottom: 0px; left: 0px; width: 100%; height: 100%;"/>
-                            <script
-                                src="//players.brightcove.net/1705665025/HJ8lQG1Eg_default/index.min.js"
-                            />
-                        </div>
-                    </div>
-                    <!-- End of Brightcove Player -->
+                    <figure type="video">
+                        <media mimeType="video/youtube" url="https://www.youtube.com/watch?v=6e3kPp0d_WY">
+                            <desc>Ours to Reason Why: Intervention in Vietnam, Reaction in America</desc>
+                        </media>
+                    </figure>
 
                     <p>
                         <list>
